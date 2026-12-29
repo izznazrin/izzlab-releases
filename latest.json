@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.12",
-  "versionCode": 26,
-  "apkUrl": "https://github.com/izznazrin/izzlab-releases/releases/download/v1.3.12/izzlab-1.3.12.apk",
-  "notes": "Baiki model OCR 404 dalam APK: model bahasa disimpan tidak mampat (gzip false) supaya dimuatkan dengan betul.",
+  "versionName": "1.3.13",
+  "versionCode": 27,
+  "apkUrl": "https://github.com/izznazrin/izzlab-releases/releases/download/v1.3.13/izzlab-1.3.13.apk",
+  "notes": "Baht lebih laju: OCR guna enjin natif Android (Tesseract4Android), loop dioptimumkan supaya kamera tak lag.",
   "mandatory": false,
-  "releasedAt": "2026-12-29T06:41:12.993Z"
+  "releasedAt": "2026-12-29T06:55:21.596Z"
 }
