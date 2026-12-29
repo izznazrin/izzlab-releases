@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.9",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/izznazrin/izzlab-releases/releases/download/v1.3.9/izzlab-1.3.9.apk",
-  "notes": "Betulkan pin Pejabat yang tertutup kad laluan: peta kini simpan ruang di bahagian atas supaya kedua-dua pin Rumah dan Pejabat sentiasa kelihatan.",
+  "versionName": "1.3.10",
+  "versionCode": 24,
+  "apkUrl": "https://github.com/izznazrin/izzlab-releases/releases/download/v1.3.10/izzlab-1.3.10.apk",
+  "notes": "Tambah tab Baht: kamera tukar harga Thai (฿/บาท) ke Ringgit Malaysia secara langsung, dengan mod beku untuk imbas penuh dan tetapan kadar.",
   "mandatory": false,
-  "releasedAt": "2026-11-18T15:53:05.122Z"
+  "releasedAt": "2026-12-29T06:19:26.512Z"
 }
