@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.13",
-  "versionCode": 27,
-  "apkUrl": "https://github.com/izznazrin/izzlab-releases/releases/download/v1.3.13/izzlab-1.3.13.apk",
-  "notes": "Baht lebih laju: OCR guna enjin natif Android (Tesseract4Android), loop dioptimumkan supaya kamera tak lag.",
+  "versionName": "1.3.14",
+  "versionCode": 28,
+  "apkUrl": "https://github.com/izznazrin/izzlab-releases/releases/download/v1.3.14/izzlab-1.3.14.apk",
+  "notes": "Baiki status & hint Baht berkelip; imbasan terus kekal stabil.",
   "mandatory": false,
-  "releasedAt": "2026-12-29T06:55:21.596Z"
+  "releasedAt": "2026-12-29T07:07:06.093Z"
 }
